@@ -5,6 +5,11 @@
 
 `all_commands_99_analysis.txt` contains information on all subsequent analyses (with corresponding scripts for each analysis in R below)
 
+### The key background file for individuals that all R scripts and some bash scripts use for background information:
+`background_2021_99.csv` has all this information including individual number, species, lake, gill raker count, sex, sequencing depth, and SRA accession (to be filled upon publication)
+
+### Corresponding analysis-specific R scripts include: 
+
 ### These analyses include: 
 1. PCAs
 - 1.1 Full 99 dataset (without outgroups)
@@ -18,7 +23,6 @@
 5. GWAS
 - 5.1 Gill raker count
 - 5.2 Sex
-- 5.3 Standard length
 6. parallel study
 - 6.1 PCA
 - 6.2 Fst
@@ -29,9 +33,3 @@
 - 8.1 profundus
 - 8.2 nobilis
 9. KEGG differences for fst outlier overlaps
-
-### The key background file for individuals that all R scripts and some bash scripts use for background information:
-`background_2021_99.csv` has all this information including individual number, species, lake, gill raker count, sex, sequencing depth, and SRA accession (to be filled upon publication)
-
-### Corresponding analysis-specific R scripts include: 
-
