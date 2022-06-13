@@ -30,4 +30,6 @@
 
 Tests for gene length relating to enrichment of GO outliers (CSS and FST) can be found here: `GO_enrichment_length.R`
 
+Tests of phenotypic variation can be found here: `Phenotypes.R`
+
 Details on ENA upload of raw data can be found in: `ena_upload.txt` and `fastq2_filled_RDK.tsv`
