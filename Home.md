@@ -11,7 +11,7 @@
 ### Corresponding analysis-specific R scripts include: 
 
 ### These analyses include: 
-1. PCAs
+1. PCAs - `all_commands_99_analysis_01.R`
 - 1.1 Full 99 dataset (without outgroups)
 - 1.2 Individual lakes
 2. RAxML
