@@ -16,10 +16,7 @@
 - 1.2 Individual lakes
 2. RAxML
 3. Admixture
-4. Dsuites
-- 4.1 Large pelagic introgression?
-- 4.2 Profundal - C. profundus and C. nobilis introgression?
-- 4.3 C. acrinasus in Thun - does it have Thun alleles or just constance fish there?
+4. Dsuites - dataset-wide f-branch stats
 5. GWAS
 - 5.1 Gill raker count
 - 5.2 Sex
@@ -29,7 +26,4 @@
 - 6.3 CSS
 - 6.4 outlier analysis
 7. f4 statistics
-8. fixed differencesd
-- 8.1 profundus
-- 8.2 nobilis
 9. KEGG differences for fst outlier overlaps
