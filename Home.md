@@ -15,15 +15,19 @@
 - 1.1 Full 99 dataset (without outgroups)
 - 1.2 Individual lakes
 2. RAxML
-3. Admixture
-4. Dsuites - dataset-wide f-branch stats
-5. GWAS
+3. Admixture - `all_commands_99_analysis_03.R`
+4. Dsuites - dataset-wide f-branch stats - `Dsuite_tree_parser.R` and `parse_z_scores.R`
+5. GWAS - `all_commands_99_analysis_05.R`
 - 5.1 Gill raker count
 - 5.2 Sex
 6. parallel study
-- 6.1 PCA
-- 6.2 Fst
-- 6.3 CSS
-- 6.4 outlier analysis
-7. f4 statistics
-9. KEGG differences for fst outlier overlaps
+- 6.1 PCA - `all_commands_99_analysis_rev_response_06.R`
+- 6.2 Fst - `all_commands_99_analysis_rev_response_06.R`
+- 6.3 CSS - `all_commands_99_analysis_rev_response_06.R`
+- 6.4 outlier analysis - `all_commands_99_analysis_rev_response_06_4.R` and `CS_outliers_response_1659.R`
+7. f4 statistics - `all_commands_99_analysis_07.R` 
+9. KEGG differences for fst outlier overlaps `all_commands_99_analysis_09.R`
+
+Tests for gene length relating to enrichment of GO outliers (CSS and FST) can be found here: `GO_enrichment_length.R`
+
+Details on ENA upload of raw data can be found in: `ena_upload.txt` and `fastq2_filled_RDK.tsv`
